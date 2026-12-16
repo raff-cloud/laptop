@@ -17,10 +17,6 @@ Ready-to-paste content for the Houzz business profile (username "palmview", sign
 - Company name: PalmView Custom Homes. No award claims, no fluffy marketing words.
 - Wingrove and Kenbarb photos show work in progress (framing and sheathing). The descriptions say so.
 
-## Kenbarb: city not confirmed
-
-Replace {CITY} with the confirmed city before uploading. Do not set a location until it is confirmed.
-
 ## 11 Wincott Dr, Etobicoke
 
 Drive folder: https://drive.google.com/drive/folders/1iI1kI_pO0KZkUMH3t5YNeU6sPCJc1_rG
@@ -86,26 +82,26 @@ This modern farmhouse custom home in Oakville is a PalmView Custom Homes design-
 | 16.jpg | Double-height room with tall windows and steel beams, Oakville custom home | Other |
 | 17.jpg | Long open main floor room with large windows, Oakville custom home | Other |
 
-## 2393 Kenbarb (city to confirm)
+## 2393 Kenbarb, Mississauga
 
 Drive folder: https://drive.google.com/drive/folders/1tjqC_wpDG-XjJEx-lWI61Qu9asjO_jsT
 
-**Title:** Modern Second-Storey Addition, {CITY}
+**Title:** Modern Second-Storey Addition, Mississauga
 
-**Location:** Confirm city first
+**Location:** Mississauga, ON
 
 **Cover photo:** 3.jpg
 
 **Description:**
 
-This modern second-storey addition in {CITY} is a PalmView Custom Homes design-build project, shown during construction. If you like your location but need more space, adding a floor lets you keep your lot and your neighbourhood. Here, a full new second storey sits on the existing brick main floor, with a projecting upper section over the front entry supported by steel posts. You can see the new window openings, the covered walkway to your front door, and the double garage tied into the new design. The low-slope roofline gives your home a cleaner, modern profile. With design and construction under one team, you have one point of contact from drawings to completion.
+This modern second-storey addition in Mississauga is a PalmView Custom Homes design-build project, shown during construction. If you like your location but need more space, adding a floor lets you keep your lot and your neighbourhood. Here, a full new second storey sits on the existing brick main floor, with a projecting upper section over the front entry supported by steel posts. You can see the new window openings, the covered walkway to your front door, and the double garage tied into the new design. The low-slope roofline gives your home a cleaner, modern profile. With design and construction under one team, you have one point of contact from drawings to completion.
 
 | File | Caption | Room type |
 |---|---|---|
-| 1.jpg | Covered front entry under new second-storey addition, {CITY} | Entry |
-| 2.jpg | Covered entry walkway with brick walls and glass front door, {CITY} addition | Entry |
-| 3.jpg | Front elevation with new second storey over brick main floor and double garage, {CITY} | Exterior |
-| 4.jpg | Driveway view of second-storey addition and double garage, {CITY} | Exterior |
-| 5.jpg | Side view of second-storey addition with projecting upper floor, {CITY} | Exterior |
-| 6.jpg | Corner view of second-storey addition with new windows, {CITY} | Exterior |
-| 7.jpg | Covered entry with steel posts under projecting upper floor, {CITY} addition | Entry |
+| 1.jpg | Covered front entry under new second-storey addition, Mississauga | Entry |
+| 2.jpg | Covered entry walkway with brick walls and glass front door, Mississauga addition | Entry |
+| 3.jpg | Front elevation with new second storey over brick main floor and double garage, Mississauga | Exterior |
+| 4.jpg | Driveway view of second-storey addition and double garage, Mississauga | Exterior |
+| 5.jpg | Side view of second-storey addition with projecting upper floor, Mississauga | Exterior |
+| 6.jpg | Corner view of second-storey addition with new windows, Mississauga | Exterior |
+| 7.jpg | Covered entry with steel posts under projecting upper floor, Mississauga addition | Entry |

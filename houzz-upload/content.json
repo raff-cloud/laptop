@@ -5,38 +5,110 @@
     "cover": "2",
     "description": "This modern farmhouse custom home in Oakville is a PalmView Custom Homes design-build project, shown here during construction. If you are planning a new home, these photos show you what goes into it before the finishes go in. You can see the white stucco exterior, black window frames, steep gables with wood trim, and a black shingle roof on a lot with mature trees. Inside, structural steel beams open up the main floor so your living spaces flow together, and a double-height room with tall windows brings in natural light. Large windows and glass doors connect the rear rooms to your yard. With design and construction under one team, you have one point of contact from drawings to move-in.",
     "photos": {
-      "1": ["Front exterior with white stucco and black windows, Oakville custom home", "Exterior"],
-      "2": ["White stucco exterior with steep gables and black windows, Oakville custom home", "Exterior"],
-      "3": ["Front elevation with gabled roofline and covered entry, Oakville custom home", "Exterior"],
-      "4": ["Aerial view of front elevation and black shingle roof, Oakville custom home", "Exterior"],
-      "5": ["Aerial front view with mature trees, Oakville custom home", "Exterior"],
-      "6": ["Aerial street view of new custom home on a tree-lined lot, Oakville", "Exterior"],
-      "7": ["Aerial view of front gables and entry, Oakville custom home", "Exterior"],
-      "8": ["Overhead aerial view of roof and lot, Oakville custom home", "Exterior"],
-      "9": ["Main floor framing with open sightlines to rear windows, Oakville custom home", "Other"],
-      "10": ["Framed central hallway on the main floor, Oakville custom home", "Hall"],
-      "11": ["Framed rear room with large windows and glass doors, Oakville custom home", "Other"],
-      "12": ["Framed rear room with glass doors to the yard, Oakville custom home", "Other"],
-      "13": ["Double-height space with tall windows during framing, Oakville custom home", "Other"],
-      "14": ["Looking up into a double-height space with tall windows, Oakville custom home", "Other"],
-      "15": ["Open main floor with structural steel beam, Oakville custom home", "Other"],
-      "16": ["Double-height room with tall windows and steel beams, Oakville custom home", "Other"],
-      "17": ["Long open main floor room with large windows, Oakville custom home", "Other"]
+      "1": [
+        "Front exterior with white stucco and black windows, Oakville custom home",
+        "Exterior"
+      ],
+      "2": [
+        "White stucco exterior with steep gables and black windows, Oakville custom home",
+        "Exterior"
+      ],
+      "3": [
+        "Front elevation with gabled roofline and covered entry, Oakville custom home",
+        "Exterior"
+      ],
+      "4": [
+        "Aerial view of front elevation and black shingle roof, Oakville custom home",
+        "Exterior"
+      ],
+      "5": [
+        "Aerial front view with mature trees, Oakville custom home",
+        "Exterior"
+      ],
+      "6": [
+        "Aerial street view of new custom home on a tree-lined lot, Oakville",
+        "Exterior"
+      ],
+      "7": [
+        "Aerial view of front gables and entry, Oakville custom home",
+        "Exterior"
+      ],
+      "8": [
+        "Overhead aerial view of roof and lot, Oakville custom home",
+        "Exterior"
+      ],
+      "9": [
+        "Main floor framing with open sightlines to rear windows, Oakville custom home",
+        "Other"
+      ],
+      "10": [
+        "Framed central hallway on the main floor, Oakville custom home",
+        "Hall"
+      ],
+      "11": [
+        "Framed rear room with large windows and glass doors, Oakville custom home",
+        "Other"
+      ],
+      "12": [
+        "Framed rear room with glass doors to the yard, Oakville custom home",
+        "Other"
+      ],
+      "13": [
+        "Double-height space with tall windows during framing, Oakville custom home",
+        "Other"
+      ],
+      "14": [
+        "Looking up into a double-height space with tall windows, Oakville custom home",
+        "Other"
+      ],
+      "15": [
+        "Open main floor with structural steel beam, Oakville custom home",
+        "Other"
+      ],
+      "16": [
+        "Double-height room with tall windows and steel beams, Oakville custom home",
+        "Other"
+      ],
+      "17": [
+        "Long open main floor room with large windows, Oakville custom home",
+        "Other"
+      ]
     }
   },
   "kenbarb": {
-    "title": "Modern Second-Storey Addition, {CITY}",
-    "city": null,
+    "title": "Modern Second-Storey Addition, Mississauga",
+    "city": "Mississauga, ON",
     "cover": "3",
-    "description": "This modern second-storey addition in {CITY} is a PalmView Custom Homes design-build project, shown during construction. If you like your location but need more space, adding a floor lets you keep your lot and your neighbourhood. Here, a full new second storey sits on the existing brick main floor, with a projecting upper section over the front entry supported by steel posts. You can see the new window openings, the covered walkway to your front door, and the double garage tied into the new design. The low-slope roofline gives your home a cleaner, modern profile. With design and construction under one team, you have one point of contact from drawings to completion.",
+    "description": "This modern second-storey addition in Mississauga is a PalmView Custom Homes design-build project, shown during construction. If you like your location but need more space, adding a floor lets you keep your lot and your neighbourhood. Here, a full new second storey sits on the existing brick main floor, with a projecting upper section over the front entry supported by steel posts. You can see the new window openings, the covered walkway to your front door, and the double garage tied into the new design. The low-slope roofline gives your home a cleaner, modern profile. With design and construction under one team, you have one point of contact from drawings to completion.",
     "photos": {
-      "1": ["Covered front entry under new second-storey addition, {CITY}", "Entry"],
-      "2": ["Covered entry walkway with brick walls and glass front door, {CITY} addition", "Entry"],
-      "3": ["Front elevation with new second storey over brick main floor and double garage, {CITY}", "Exterior"],
-      "4": ["Driveway view of second-storey addition and double garage, {CITY}", "Exterior"],
-      "5": ["Side view of second-storey addition with projecting upper floor, {CITY}", "Exterior"],
-      "6": ["Corner view of second-storey addition with new windows, {CITY}", "Exterior"],
-      "7": ["Covered entry with steel posts under projecting upper floor, {CITY} addition", "Entry"]
+      "1": [
+        "Covered front entry under new second-storey addition, Mississauga",
+        "Entry"
+      ],
+      "2": [
+        "Covered entry walkway with brick walls and glass front door, Mississauga addition",
+        "Entry"
+      ],
+      "3": [
+        "Front elevation with new second storey over brick main floor and double garage, Mississauga",
+        "Exterior"
+      ],
+      "4": [
+        "Driveway view of second-storey addition and double garage, Mississauga",
+        "Exterior"
+      ],
+      "5": [
+        "Side view of second-storey addition with projecting upper floor, Mississauga",
+        "Exterior"
+      ],
+      "6": [
+        "Corner view of second-storey addition with new windows, Mississauga",
+        "Exterior"
+      ],
+      "7": [
+        "Covered entry with steel posts under projecting upper floor, Mississauga addition",
+        "Entry"
+      ]
     }
   },
   "wincott": {
@@ -45,20 +117,62 @@
     "cover": "21",
     "description": "This modern condo kitchen renovation in Etobicoke is a PalmView Custom Homes design-build project. If your condo kitchen feels dated, this one shows you what is possible. You get light wood lower cabinets, flat white uppers, and a glossy green vertical tile backsplash that gives the room real character. A large island adds prep space, with a built-in microwave tucked into the island cabinets. Stainless steel appliances, a chimney range hood, pot lights and a matte black faucet finish the space. Your kitchen opens to the dining area and floor-to-ceiling windows, so you can cook and still enjoy the view. With design and construction under one team, you have one point of contact from the first layout to the finished kitchen.",
     "photos": {
-      "21": ["Renovated condo kitchen with large island and green tile backsplash, Etobicoke", "Kitchen"],
-      "22": ["Kitchen island with light wood panels beside the stairs, Etobicoke condo kitchen", "Kitchen"],
-      "23": ["L-shaped kitchen with green backsplash and stainless appliances, Etobicoke condo", "Kitchen"],
-      "24": ["Kitchen view to dining area and floor-to-ceiling windows, Etobicoke condo", "Kitchen"],
-      "25": ["Open kitchen with island and living area with city views, Etobicoke condo", "Kitchen"],
-      "26": ["Kitchen island with light wood finish and white countertop, Etobicoke condo", "Kitchen"],
-      "27": ["Stainless steel range and dishwasher with light wood cabinets, Etobicoke condo kitchen", "Kitchen"],
-      "28": ["Green vertical tile backsplash with matte black faucet, Etobicoke condo kitchen", "Kitchen"],
-      "29": ["Built-in microwave in light wood island cabinets, Etobicoke condo kitchen", "Kitchen"],
-      "30": ["Corner sink area with glossy green tile backsplash, Etobicoke condo kitchen", "Kitchen"],
-      "31": ["White upper cabinets, stainless range hood and green tile backsplash, Etobicoke condo", "Kitchen"],
-      "32": ["Light wood lower cabinets and stainless dishwasher under green tile, Etobicoke condo kitchen", "Kitchen"],
-      "33": ["Island drawers and built-in microwave beside the dining area, Etobicoke condo kitchen", "Kitchen"],
-      "34": ["Matte black pull-down faucet and green tile backsplash detail, Etobicoke condo kitchen", "Kitchen"]
+      "21": [
+        "Renovated condo kitchen with large island and green tile backsplash, Etobicoke",
+        "Kitchen"
+      ],
+      "22": [
+        "Kitchen island with light wood panels beside the stairs, Etobicoke condo kitchen",
+        "Kitchen"
+      ],
+      "23": [
+        "L-shaped kitchen with green backsplash and stainless appliances, Etobicoke condo",
+        "Kitchen"
+      ],
+      "24": [
+        "Kitchen view to dining area and floor-to-ceiling windows, Etobicoke condo",
+        "Kitchen"
+      ],
+      "25": [
+        "Open kitchen with island and living area with city views, Etobicoke condo",
+        "Kitchen"
+      ],
+      "26": [
+        "Kitchen island with light wood finish and white countertop, Etobicoke condo",
+        "Kitchen"
+      ],
+      "27": [
+        "Stainless steel range and dishwasher with light wood cabinets, Etobicoke condo kitchen",
+        "Kitchen"
+      ],
+      "28": [
+        "Green vertical tile backsplash with matte black faucet, Etobicoke condo kitchen",
+        "Kitchen"
+      ],
+      "29": [
+        "Built-in microwave in light wood island cabinets, Etobicoke condo kitchen",
+        "Kitchen"
+      ],
+      "30": [
+        "Corner sink area with glossy green tile backsplash, Etobicoke condo kitchen",
+        "Kitchen"
+      ],
+      "31": [
+        "White upper cabinets, stainless range hood and green tile backsplash, Etobicoke condo",
+        "Kitchen"
+      ],
+      "32": [
+        "Light wood lower cabinets and stainless dishwasher under green tile, Etobicoke condo kitchen",
+        "Kitchen"
+      ],
+      "33": [
+        "Island drawers and built-in microwave beside the dining area, Etobicoke condo kitchen",
+        "Kitchen"
+      ],
+      "34": [
+        "Matte black pull-down faucet and green tile backsplash detail, Etobicoke condo kitchen",
+        "Kitchen"
+      ]
     }
   }
 }
